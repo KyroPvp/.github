@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Player bug report
+    url: https://github.com/KyroPvp/Issue-Tracking/issues
+    about: Playing on Kyro and found a bug? Report it here.
+  - name: Security problem
+    url: https://github.com/KyroPvp/.github/blob/main/SECURITY.md
+    about: Report security problems privately, never in a public issue.
